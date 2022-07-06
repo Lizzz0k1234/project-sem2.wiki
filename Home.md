@@ -30,4 +30,4 @@
 [Тестирование](https://docs.google.com/spreadsheets/d/1bLKhfxSTlPKJOWaqLHNy9eBV0Dq7ZyorNzH9xHL47TE/edit?usp=sharing)
 
 ## Документация
-* 
+* [Техническое задание](https://docs.google.com/document/d/17CX5jzoSn4I3pxGudw6D2Ka2LFrO5HZe/edit?usp=sharing&ouid=108853223872157641544&rtpof=true&sd=true)
